@@ -1,0 +1,42 @@
+.admin-shell {
+    background: linear-gradient(135deg, #f7fbff 0%, #eef8f2 100%);
+    border: 1px solid #dde9df;
+    border-radius: 16px;
+    padding: 1.25rem;
+}
+
+.admin-title {
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    margin-bottom: 1rem;
+}
+
+.metric-card {
+    border: 0;
+    border-radius: 14px;
+    box-shadow: 0 10px 20px rgba(10, 55, 38, 0.08);
+    overflow: hidden;
+}
+
+.metric-head {
+    height: 6px;
+    background: linear-gradient(90deg, #0d6e6e, #2ca58d);
+}
+
+.metric-label {
+    font-size: 0.85rem;
+    color: #4b5a54;
+    margin-bottom: 0.25rem;
+}
+
+.metric-value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #13231d;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.quick-link {
+    border-radius: 10px;
+}

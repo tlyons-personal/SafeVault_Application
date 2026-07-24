@@ -1,0 +1,21 @@
+@page "/create-user"
+@model SafeVault.Web.Pages.Users.CreateModel
+
+<h2>Create User</h2>
+
+<!-- <from action="/submit" method="post"> -->
+<form method="post">
+    <label asp-for="user.Username"></label>
+    <input asp-for="user.Username" />
+    <span asp-validation-for="user.Username"></span>
+
+    <label asp-for="user.Email"></label>
+    <input asp-for="user.Email" />
+    <span asp-validation-for="user.Email"></span>
+
+    <button type="submit">Submit</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

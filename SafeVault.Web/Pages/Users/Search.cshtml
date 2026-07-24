@@ -1,0 +1,52 @@
+@page "/search"
+@model SafeVault.Web.Pages.Users.SearchModel
+
+<h2>Search Users</h2>
+
+<form method="get">
+    <div>
+        <label for="searchTerm">Search by username or email:</label>
+        <input type="text" id="searchTerm" name="searchTerm" value="@Model.searchTerm" maxlength="100" />
+    </div>
+
+    <button type="submit">Search</button>
+</form>
+<hr/>
+
+@if (!string.IsNullOrWhiteSpace(Model.searchTerm))
+{
+    if (Model.users.Any())
+    {
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>User ID</th>
+                    <th>Username</th>
+                    <th>Email</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var user in Model.users)
+                {
+                    <tr>
+                        <td>@user.UserID</td>
+                        <td>@user.Username</td>
+                        <td>@user.Email</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <p>No users matched your search.</p>
+    }
+}
+else
+{
+    <p>No users matched your search.</p>
+}
+
+@{
+    ViewData["Title"] = "Search Users";
+}

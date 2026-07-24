@@ -1,0 +1,35 @@
+@page "/list-users"
+@model SafeVault.Web.Pages.Users.UsersListModel
+
+<h2>User List</h2>
+
+@if (Model.users.Any())
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>User ID</th>
+                <th>Username</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var user in Model.users)
+            {
+                <tr>
+                    <td>@user.UserID</td>
+                    <td>@user.Username</td>
+                    <td>@user.Email</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <p>No users found.</p>
+}
+
+@{
+    ViewData["Title"] = "User List";
+}

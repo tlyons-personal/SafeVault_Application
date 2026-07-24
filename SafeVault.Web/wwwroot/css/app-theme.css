@@ -1,0 +1,400 @@
+/* Admin Dashboard-inspired global theme for SafeVault pages */
+
+:root {
+    --sv-bg-1: #f7fbff;
+    --sv-bg-2: #eef8f2;
+    --sv-surface: #ffffff;
+    --sv-border: #dde9df;
+    --sv-text: #13231d;
+    --sv-muted: #4b5a54;
+    --sv-primary: #0d6e6e;
+    --sv-accent: #2ca58d;
+    --sv-shadow: 0 10px 20px rgba(10, 55, 38, 0.08);
+    --sv-radius-lg: 16px;
+    --sv-radius-md: 14px;
+    --sv-radius-sm: 10px;
+}
+
+html,
+body {
+    min-height: 100%;
+    background: linear-gradient(135deg, var(--sv-bg-1) 0%, var(--sv-bg-2) 100%);
+    color: var(--sv-text);
+}
+
+main,
+.container,
+.container-fluid {
+    position: relative;
+}
+
+main > .row,
+main > .container,
+main > .container-fluid {
+    margin-top: 1rem;
+}
+
+.page-shell,
+.card,
+.auth-panel,
+.table-wrap {
+    background: var(--sv-surface);
+    border: 1px solid var(--sv-border);
+    border-radius: var(--sv-radius-lg);
+    box-shadow: var(--sv-shadow);
+}
+
+.has-head-accent {
+    position: relative;
+    overflow: hidden;
+}
+
+.has-head-accent::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 6px;
+    width: 100%;
+    background: linear-gradient(90deg, var(--sv-primary), var(--sv-accent));
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--sv-text);
+    letter-spacing: 0.2px;
+    font-weight: 700;
+}
+
+h1 {
+    margin-bottom: 1rem;
+}
+
+p,
+.text-muted,
+.small,
+.form-text {
+    color: var(--sv-muted) !important;
+}
+
+.navbar,
+.navbar.bg-white,
+.navbar-light {
+    background: rgba(255, 255, 255, 0.88) !important;
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--sv-border);
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+    color: var(--sv-text) !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: var(--sv-primary) !important;
+}
+
+.card {
+    border: 1px solid var(--sv-border);
+    border-radius: var(--sv-radius-md);
+    overflow: hidden;
+}
+
+.card-header {
+    background: transparent;
+    border-bottom: 1px solid var(--sv-border);
+    font-weight: 600;
+}
+
+.btn {
+    border-radius: var(--sv-radius-sm);
+    font-weight: 600;
+    transition: transform 0.12s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, var(--sv-primary), var(--sv-accent));
+    border-color: var(--sv-primary);
+    box-shadow: 0 6px 14px rgba(13, 110, 110, 0.24);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: linear-gradient(90deg, #0b5f5f, #24957f);
+    border-color: #0b5f5f;
+}
+
+.btn-outline-primary {
+    border-color: var(--sv-primary);
+    color: var(--sv-primary);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+    background: var(--sv-primary);
+    border-color: var(--sv-primary);
+    color: #fff;
+}
+
+.form-control,
+.form-select {
+    border-radius: var(--sv-radius-sm);
+    border: 1px solid var(--sv-border);
+    color: var(--sv-text);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--sv-accent);
+    box-shadow: 0 0 0 0.2rem rgba(44, 165, 141, 0.2);
+}
+
+label,
+.form-label {
+    color: var(--sv-text);
+    font-weight: 600;
+}
+
+.text-danger,
+.validation-summary-errors {
+    color: #b42318 !important;
+}
+
+.table {
+    color: var(--sv-text);
+    border-color: var(--sv-border);
+}
+
+.table thead th {
+    background: #f4fbf8;
+    color: var(--sv-text);
+    font-weight: 700;
+    border-bottom: 1px solid var(--sv-border);
+}
+
+.table-hover tbody tr:hover {
+    background: #f6fcfa;
+}
+
+.alert {
+    border-radius: var(--sv-radius-sm);
+    border-width: 1px;
+}
+
+.alert-success {
+    background: #edf8f3;
+    border-color: #cce9dd;
+    color: #144d39;
+}
+
+.alert-warning {
+    background: #fff8e8;
+    border-color: #f2dfb1;
+    color: #725100;
+}
+
+.alert-danger {
+    background: #fff1f1;
+    border-color: #f1cccc;
+    color: #8a1f1f;
+}
+
+a {
+    color: var(--sv-primary);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+}
+
+a:hover,
+a:focus {
+    color: #0b5f5f;
+}
+
+.auth-panel {
+    max-width: 520px;
+    margin: 2rem auto;
+    padding: 1.25rem;
+}
+
+footer,
+.footer {
+    color: var(--sv-muted);
+    border-top: 1px solid var(--sv-border) !important;
+    background: rgba(255, 255, 255, 0.7);
+}
+
+@media (max-width: 768px) {
+    .page-shell,
+    .card,
+    .auth-panel,
+    .table-wrap {
+        border-radius: 12px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Login/Register tuning for plain Razor markup */
+main > h2 {
+    max-width: 640px;
+    margin: 0 auto 0.9rem;
+    padding-left: 0.25rem;
+    font-size: 1.55rem;
+}
+
+main > h2 + form {
+    max-width: 640px;
+    margin: 0 auto 1.25rem;
+    background: var(--sv-surface);
+    border: 1px solid var(--sv-border);
+    border-radius: var(--sv-radius-lg);
+    box-shadow: var(--sv-shadow);
+    padding: 1.15rem;
+}
+
+main > h2 + form > div {
+    display: grid;
+    gap: 0.65rem;
+}
+
+main > h2 + form label {
+    display: block;
+    font-weight: 600;
+    color: var(--sv-text);
+    margin-top: 0.2rem;
+}
+
+main > h2 + form input[type="text"],
+main > h2 + form input[type="email"],
+main > h2 + form input[type="password"],
+main > h2 + form input[type="search"] {
+    display: block;
+    width: 100%;
+    border: 1px solid var(--sv-border);
+    border-radius: var(--sv-radius-sm);
+    background: #fff;
+    color: var(--sv-text);
+    padding: 0.58rem 0.72rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+main > h2 + form input[type="text"]:focus,
+main > h2 + form input[type="email"]:focus,
+main > h2 + form input[type="password"]:focus,
+main > h2 + form input[type="search"]:focus {
+    border-color: var(--sv-accent);
+    outline: none;
+    box-shadow: 0 0 0 0.2rem rgba(44, 165, 141, 0.2);
+}
+
+main > h2 + form input[type="checkbox"] {
+    width: 1rem;
+    height: 1rem;
+    accent-color: var(--sv-primary);
+    vertical-align: middle;
+    margin-right: 0.35rem;
+}
+
+main > h2 + form button[type="submit"] {
+    margin-top: 0.65rem;
+    border: 0;
+    border-radius: var(--sv-radius-sm);
+    background: linear-gradient(90deg, var(--sv-primary), var(--sv-accent));
+    color: #fff;
+    font-weight: 700;
+    padding: 0.6rem 0.95rem;
+    box-shadow: 0 6px 14px rgba(13, 110, 110, 0.24);
+    transition: transform 0.12s ease, filter 0.2s ease;
+}
+
+main > h2 + form button[type="submit"]:hover,
+main > h2 + form button[type="submit"]:focus {
+    transform: translateY(-1px);
+    filter: brightness(0.97);
+}
+
+main > h2 + form .validation-summary-errors,
+main > h2 + form .validation-summary-valid {
+    border-radius: var(--sv-radius-sm);
+    padding: 0.45rem 0.65rem;
+    margin-bottom: 0.45rem;
+}
+
+main > h2 + form .validation-summary-errors {
+    background: #fff1f1;
+    border: 1px solid #f1cccc;
+}
+
+main > h2 + form span.field-validation-error,
+main > h2 + form span.text-danger {
+    display: block;
+    margin-top: -0.35rem;
+    margin-bottom: 0.2rem;
+    font-size: 0.88rem;
+}
+
+/* Users pages tuning */
+main > hr {
+    border-top: 1px solid var(--sv-border);
+    opacity: 1;
+    margin: 1rem auto;
+    max-width: 980px;
+}
+
+main > p {
+    max-width: 980px;
+    margin-left: auto;
+    margin-right: auto;
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px dashed #cdded4;
+    border-radius: var(--sv-radius-sm);
+    padding: 0.75rem 0.9rem;
+}
+
+main > table.table {
+    max-width: 980px;
+    margin: 0 auto 1.2rem;
+    background: var(--sv-surface);
+    border: 1px solid var(--sv-border);
+    border-radius: var(--sv-radius-md);
+    box-shadow: var(--sv-shadow);
+    overflow: hidden;
+}
+
+main > table.table th,
+main > table.table td {
+    padding: 0.75rem 0.8rem;
+    vertical-align: middle;
+}
+
+main > table.table tbody tr td:first-child {
+    color: #2f4e43;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    main > h2 {
+        max-width: 100%;
+        font-size: 1.35rem;
+    }
+
+    main > h2 + form {
+        max-width: 100%;
+        padding: 0.95rem;
+    }
+
+    main > p,
+    main > table.table,
+    main > hr {
+        max-width: 100%;
+    }
+}
